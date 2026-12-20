@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1299971,
       "digest": "sha256:091d2a4b95e1f6f69e3901c3db03aa40e31cce63481bfe0b09c0d5bcde085a68",
-      "download_count": 29,
+      "download_count": 30,
       "created_at": "2026-04-29T11:23:10Z",
       "updated_at": "2026-04-29T11:23:10Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-1.fc44.src.rpm"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1302506,
       "digest": "sha256:5121bf4f09754629c9d2408a6f2c0c56cd59f9d5763dc46e9ab954302d09e5be",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-06-21T17:13:46Z",
       "updated_at": "2026-06-21T17:13:49Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-10.fc45.src.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5505,
       "digest": "sha256:d71b4d21db35ff084148d09608da1693aaf3c59ade32d92dae0966943348c0f4",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-06-24T08:40:05Z",
       "updated_at": "2026-06-24T08:40:06Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-11.fc45.spec"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1302771,
       "digest": "sha256:6b8eb1c2996b5850d88fb742e766f308f616f0b79180d212b405e53398e98fdd",
-      "download_count": 27,
+      "download_count": 28,
       "created_at": "2026-06-24T08:40:10Z",
       "updated_at": "2026-06-24T08:40:11Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-11.fc45.src.rpm"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1302800,
       "digest": "sha256:b6e1ad3ba360b7379caf80e8c093e9d678b0edb08d991f1ac98b8c9461418099",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-04-29T16:56:27Z",
       "updated_at": "2026-04-29T16:56:28Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-2.src.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 3494,
       "digest": "sha256:d7816e0d81e7b92d6c546070ceaf616835b8a9ebfd4a631d05702556a313e43e",
-      "download_count": 31,
+      "download_count": 32,
       "created_at": "2026-05-28T23:10:31Z",
       "updated_at": "2026-05-28T23:11:40Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-3.spec"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1301508,
       "digest": "sha256:bf39c0476e3b15766f29006929508f875d8fbe2e12d0d70432b6fad92e96f4da",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-05-28T22:58:29Z",
       "updated_at": "2026-05-28T22:58:31Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-3.src.rpm"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4046,
       "digest": "sha256:8ccb71fed153db1372e213d548862eadf464dc9370d611d4dafa3e330f5086b6",
-      "download_count": 26,
+      "download_count": 27,
       "created_at": "2026-05-30T06:21:54Z",
       "updated_at": "2026-05-30T06:22:13Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-4.spec"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 1300794,
       "digest": "sha256:d934e24be77fb61ea637dd96e25f1eac6da135b860a0b666c3ce20c4f35f8a07",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-05-30T06:21:38Z",
       "updated_at": "2026-05-30T06:21:40Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-4.src.rpm"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 1301835,
       "digest": "sha256:cc1eeaa1592074b186550cba4fcb0a7e525b12918076484d945916588a193a05",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-06-01T02:31:10Z",
       "updated_at": "2026-06-01T02:31:12Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-5.src.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 5421,
       "digest": "sha256:dbbb8d052ba0e573f46216c721bcf2f0ab2d9b08178cc5dad739d8b4929333fb",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-06-01T10:28:47Z",
       "updated_at": "2026-06-01T10:28:50Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-6.spec"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 1302618,
       "digest": "sha256:30ffbad4bcce81e8de8178c11bd15aac5857d41780de639ddd4d2df2954233ba",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-06-05T10:26:59Z",
       "updated_at": "2026-06-05T10:27:02Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2-8.src.rpm"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 2087374,
       "digest": "sha256:85306d655e3579b8777056161616af5591cab626d4988710740d3dc91f5beb9a",
-      "download_count": 444,
+      "download_count": 446,
       "created_at": "2026-04-29T11:23:10Z",
       "updated_at": "2026-04-29T11:23:11Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.aarch64-apple-darwin.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 2273563,
       "digest": "sha256:bdb592e933274aa6437a3d9b45aa93d2be62292eab978f7e8612c12ed42b4a49",
-      "download_count": 232,
+      "download_count": 234,
       "created_at": "2026-04-29T11:23:00Z",
       "updated_at": "2026-04-29T11:23:01Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.aarch64-unknown-linux-musl.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 1282820,
       "digest": "sha256:a556fcd7bb95ff1ba9977db77e477cd844d074f417b246070ab7f883d5a05f70",
-      "download_count": 88,
+      "download_count": 89,
       "created_at": "2026-04-29T16:32:56Z",
       "updated_at": "2026-04-29T16:32:58Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 870,
       "digest": "sha256:061b72ca041070bcb1a8fb9df2d49ad33cdf1fff4e145a618d5876e02b7bf113",
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2026-05-26T21:13:35Z",
       "updated_at": "2026-05-26T21:13:36Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.tar.gz.asc"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 1811381,
       "digest": "sha256:58b284e3d808a9c916320996988d73625778d590bc90c6029327f7d86cd2a608",
-      "download_count": 227,
+      "download_count": 230,
       "created_at": "2026-04-29T11:23:07Z",
       "updated_at": "2026-04-29T11:23:08Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.x86_64-pc-windows-msvc.zip"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 2306853,
       "digest": "sha256:f601d0e7011257861eb2512f98f1d67612d1fadf86c6e3183d981f1ffb09f6e8",
-      "download_count": 3465,
+      "download_count": 3508,
       "created_at": "2026-04-29T11:23:04Z",
       "updated_at": "2026-04-29T11:23:04Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.x86_64-unknown-linux-gnu.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 1538598,
       "digest": "sha256:a0fd18b463487f6a25d68fb1db05c3fca662de27050463a2f9fe009f6c67a4bb",
-      "download_count": 102,
+      "download_count": 104,
       "created_at": "2026-04-29T11:23:08Z",
       "updated_at": "2026-04-29T11:23:09Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.x86_64-unknown-linux-musl.deb"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 2402055,
       "digest": "sha256:9d1c6a61b1f04f9e1aa84fe18634a6296aa22061c62d39416a3fa23fba066803",
-      "download_count": 5032,
+      "download_count": 5054,
       "created_at": "2026-04-29T11:23:04Z",
       "updated_at": "2026-04-29T11:23:04Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch-0.4.2.x86_64-unknown-linux-musl.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 1820,
       "digest": "sha256:d6ace7e5fae1eaca7b9bafa8f3c06a3395e9b626a5f923ed01283c344af1a93d",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-04-29T11:23:03Z",
       "updated_at": "2026-04-29T11:23:03Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch_0.4.2-1.dsc"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 1279719,
       "digest": "sha256:b99475b07e14f244e34c7a2aa5bf2302465f0b02a8a02d202abc2190ac34c1fb",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-04-29T11:23:03Z",
       "updated_at": "2026-04-29T11:23:03Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch_0.4.2.orig.tar.gz"
