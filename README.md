@@ -47,12 +47,12 @@ Total: **13,338** lines of code across **62** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 4 | 24 | 0 | 3 | 1 | 136 |
-| last720d | 2025-01-01 | 5 | 35 | 0 | 16 | 5 | 227 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 4 | 24 | 0 | 3 | 1 | 136 |
+| last720d | 2025-01-02 | 5 | 35 | 0 | 16 | 5 | 227 |
 
 ## Release assets
 
@@ -93,6 +93,18 @@ Total: **13,338** lines of code across **62** files in the top 5 languages.
 | [hwatch_0.4.2-1_source.changes](https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch_0.4.2-1_source.changes) | 1.4 KiB | `other` |
 | [hwatch_0.4.2.orig.tar.gz](https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch_0.4.2.orig.tar.gz) | 1.2 MiB | `native/unknown` |
 
+## Distribution status
+
+Reported by **26** distros on [repology.org](https://repology.org/project/hwatch). **15** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.4.2` | ✅ latest |
+| Debian 14 | `0.4.2` | ✅ latest |
+| Homebrew | `0.4.2` | ✅ latest |
+| Nix unstable | `0.4.2` | ✅ latest |
+| Alpine edge | `0.3.11` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for hwatch lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hwatch` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +114,4 @@ Install metadata for hwatch lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:40:47Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:07:11Z._
