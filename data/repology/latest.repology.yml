@@ -1,3 +1,16 @@
+- repo: kali_rolling
+  subrepo: main
+  srcname: hwatch
+  binnames:
+    - hwatch
+  visiblename: hwatch
+  version: 0.4.2
+  origversion: 0.4.2-3
+  status: newest
+  maintainers:
+    - blacknon@orebibou.com
+  categories:
+    - utils
 - repo: alpine_edge
   subrepo: testing
   srcname: hwatch
@@ -171,19 +184,6 @@
   origversion: null
   status: rolling
   summary: Modern alternative to the watch command
-- repo: kali_rolling
-  subrepo: main
-  srcname: hwatch
-  binnames:
-    - hwatch
-  visiblename: hwatch
-  version: 0.4.2
-  origversion: 0.4.2-3
-  status: newest
-  maintainers:
-    - blacknon@orebibou.com
-  categories:
-    - utils
 - repo: macports
   srcname: sysutils/hwatch
   binname: hwatch
@@ -314,3 +314,39 @@
     - blacknon@orebibou.com
   categories:
     - universe/utils
+- repo: vaur
+  srcname: hwatch
+  binname: hwatch
+  visiblename: hwatch
+  version: 0.4.2
+  origversion: 0.4.2-1
+  status: newest
+  summary: A modern alternative to the watch command
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: hwatch-bin
+  binname: hwatch-bin
+  visiblename: hwatch-bin
+  version: 0.4.2
+  origversion: 0.4.2-1
+  status: newest
+  summary: A modern alternative to the watch command
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: hwatch-git
+  binname: hwatch-git
+  visiblename: hwatch-git
+  version: 0.3.14.r0.gdf88367
+  origversion: 0.3.14.r0.gdf88367-1
+  status: rolling
+  summary: A modern alternative to the watch command (git)
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
