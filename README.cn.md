@@ -37,7 +37,7 @@ x install hwatch
 
 ## 流行度
 
-- **Star**: 1,100 · **Fork**: 30 · **开放 issue**: 101 · **贡献者**: 21
+- **Star**: 1,101 · **Fork**: 30 · **开放 issue**: 101 · **贡献者**: 21
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install hwatch
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 4 | 24 | 0 | 3 | 1 | 136 |
-| last720d | 2025-01-03 | 5 | 34 | 0 | 16 | 5 | 227 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 4 | 24 | 0 | 3 | 1 | 136 |
+| last720d | 2025-01-04 | 5 | 34 | 0 | 16 | 5 | 226 |
 
 ## Release 资产
 
@@ -93,18 +93,6 @@ x install hwatch
 | [hwatch_0.4.2-1_source.changes](https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch_0.4.2-1_source.changes) | 1.4 KiB | `other` |
 | [hwatch_0.4.2.orig.tar.gz](https://github.com/blacknon/hwatch/releases/download/0.4.2/hwatch_0.4.2.orig.tar.gz) | 1.2 MiB | `native/unknown` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/hwatch) 上共有 **29** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.4.2` | ✅ latest |
-| Debian 14 | `0.4.2` | ✅ latest |
-| Homebrew | `0.4.2` | ✅ latest |
-| Nix unstable | `0.4.2` | ✅ latest |
-| Alpine edge | `0.3.11` | ⚠️ outdated |
-
 ## 改进这些数据
 
 hwatch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hwatch` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -114,4 +102,4 @@ hwatch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:04:59Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T05:59:58Z._
