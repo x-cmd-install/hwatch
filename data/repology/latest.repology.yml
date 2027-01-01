@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: hwatch
+  visiblename: hwatch
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Modern alternative to the watch command
 - repo: kali_rolling
   subrepo: main
   srcname: hwatch
@@ -6,11 +13,44 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: 0.4.2-3
-  status: newest
+  status: outdated
   maintainers:
     - blacknon@orebibou.com
   categories:
     - utils
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: hwatch
+  binnames:
+    - hwatch
+  visiblename: hwatch
+  version: 0.4.2
+  origversion: 0.4.2-3
+  status: outdated
+  maintainers:
+    - blacknon@orebibou.com
+  categories:
+    - utils
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: hwatch
+  binnames:
+    - hwatch
+  visiblename: hwatch
+  version: 0.4.2
+  origversion: 0.4.2-3
+  status: outdated
+  maintainers:
+    - blacknon@orebibou.com
+  categories:
+    - utils
+- repo: homebrew
+  srcname: hwatch
+  visiblename: hwatch
+  version: 0.4.3
+  origversion: null
+  status: newest
+  summary: Modern alternative to the watch command
 - repo: alpine_edge
   subrepo: testing
   srcname: hwatch
@@ -87,7 +127,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: 0.4.2-alt1
-  status: newest
+  status: outdated
   summary: Alternative watch command
   maintainers:
     - amakeenk@altlinux.org
@@ -101,7 +141,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: 0.4.2-1
-  status: newest
+  status: outdated
   summary: A modern alternative to the watch command
   maintainers:
     - orhun@aur
@@ -111,8 +151,8 @@
   srcname: hwatch-bin
   binname: hwatch-bin
   visiblename: hwatch-bin
-  version: 0.4.2
-  origversion: 0.4.2-1
+  version: 0.4.3
+  origversion: 0.4.3-1
   status: newest
   summary: A modern alternative to the watch command
   maintainers:
@@ -139,58 +179,18 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: 0.4.2-3
-  status: newest
+  status: outdated
   maintainers:
     - blacknon@orebibou.com
   categories:
     - utils
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: hwatch
-  binnames:
-    - hwatch
-  visiblename: hwatch
-  version: 0.4.2
-  origversion: 0.4.2-3
-  status: newest
-  maintainers:
-    - blacknon@orebibou.com
-  categories:
-    - utils
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: hwatch
-  binnames:
-    - hwatch
-  visiblename: hwatch
-  version: 0.4.2
-  origversion: 0.4.2-3
-  status: newest
-  maintainers:
-    - blacknon@orebibou.com
-  categories:
-    - utils
-- repo: homebrew
-  srcname: hwatch
-  visiblename: hwatch
-  version: 0.4.2
-  origversion: null
-  status: newest
-  summary: Modern alternative to the watch command
-- repo: homebrew
-  srcname: hwatch
-  visiblename: hwatch
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Modern alternative to the watch command
 - repo: macports
   srcname: sysutils/hwatch
   binname: hwatch
   visiblename: hwatch
   version: 0.4.2
   origversion: null
-  status: newest
+  status: outdated
   summary: hwatch is an alternative watch command that records the result of command execution and can display history and diffs.
   maintainers:
     - herbygillot@github
@@ -247,7 +247,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Modern alternative to the watch command
   maintainers:
     - iamanaws@httpd.dev
@@ -258,7 +258,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Modern alternative to the watch command
   maintainers:
     - iamanaws@httpd.dev
@@ -269,7 +269,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: null
-  status: newest
+  status: outdated
   summary: Modern alternative to the watch command
   maintainers:
     - iamanaws@httpd.dev
@@ -283,7 +283,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: 0.4.2-3
-  status: newest
+  status: outdated
   maintainers:
     - blacknon@orebibou.com
   categories:
@@ -296,7 +296,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: 0.4.2-3
-  status: newest
+  status: outdated
   maintainers:
     - blacknon@orebibou.com
   categories:
@@ -309,7 +309,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: 0.4.2-3
-  status: newest
+  status: outdated
   maintainers:
     - blacknon@orebibou.com
   categories:
@@ -320,7 +320,7 @@
   visiblename: hwatch
   version: 0.4.2
   origversion: 0.4.2-1
-  status: newest
+  status: outdated
   summary: A modern alternative to the watch command
   maintainers:
     - orhun@aur
@@ -332,7 +332,7 @@
   visiblename: hwatch-bin
   version: 0.4.2
   origversion: 0.4.2-1
-  status: newest
+  status: outdated
   summary: A modern alternative to the watch command
   maintainers:
     - dominiquini@aur

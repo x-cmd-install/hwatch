@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1824396,
       "digest": "sha256:766792c711e13af54c0ee34b4f390bb7a77942365c3e15ac2077ff41645b9905",
-      "download_count": 5,
+      "download_count": 16,
       "created_at": "2026-12-30T15:21:48Z",
       "updated_at": "2026-12-30T15:21:52Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.aarch64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2006383,
       "digest": "sha256:f59ad0149d5433426af1a790ca12b3e4e643c1f9f0dcd7229825a6236843bbed",
-      "download_count": 9,
+      "download_count": 15,
       "created_at": "2026-12-30T15:21:48Z",
       "updated_at": "2026-12-30T15:21:49Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.aarch64-unknown-linux-musl.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1911467,
       "digest": "sha256:2c21400096ea469f1999f4279056dc1f8ac79d73cb69378d08c2543901d7b43a",
-      "download_count": 7,
+      "download_count": 10,
       "created_at": "2026-12-30T15:21:47Z",
       "updated_at": "2026-12-30T15:21:48Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.x86_64-apple-darwin.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1742789,
       "digest": "sha256:49a920d826f8072dfe42e7a362fe0dbbaa4cea2e618bddf9eca3717a64778583",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-30T15:21:46Z",
       "updated_at": "2026-12-30T15:21:47Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.x86_64-fedora.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1623693,
       "digest": "sha256:9dc636b7e49517e6bc4ad17228ea62df844bc107508fe840907090bf5ba7dbf4",
-      "download_count": 9,
+      "download_count": 19,
       "created_at": "2026-12-30T15:21:44Z",
       "updated_at": "2026-12-30T15:21:45Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.x86_64-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2030522,
       "digest": "sha256:57273befaef4087a8ac4016b11aab54ff54a17a116fed3ac0b529ef590ef6db6",
-      "download_count": 60,
+      "download_count": 130,
       "created_at": "2026-12-30T15:21:46Z",
       "updated_at": "2026-12-30T15:21:47Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.x86_64-unknown-linux-gnu.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2132008,
       "digest": "sha256:f1805320c3a8fdecd45a8533c112c581dc2c5b49ed7bb61acdb91459a3930f7c",
-      "download_count": 14,
+      "download_count": 34,
       "created_at": "2026-12-30T15:21:46Z",
       "updated_at": "2026-12-30T15:21:47Z",
       "browser_download_url": "https://github.com/blacknon/hwatch/releases/download/0.4.3/hwatch-0.4.3.x86_64-unknown-linux-musl.tar.gz"
@@ -690,14 +690,14 @@
   "body": "- Fix a crash and incorrect `before_result` values when using `--aftercommand` with `--limit` in interactive mode\r\n- Avoid copying the entire command history each time `--aftercommand` runs\r\n- Reduce memory usage when processing large command outputs by handling `output`, `stdout`, and `stderr` one at a time\r\n- Speed up history summaries by reusing decoded output and counting line changes directly from the diff\r\n- Remove `config`, `rayon`, and `crossbeam-channel` from the direct dependencies\r\n- Replace `ansi_term` with `nu-ansi-term` and update the `COLOR_BATCH_*` constants in `hwatch-diffmode` to use `nu_ansi_term::Color`\r\n- Add support for `ratatui` 0.30 and `similar` 3.x while retaining support for `ratatui` 0.29 and `similar` 2.7\r\n- Update Debian and Fedora packaging and add a Fedora Rawhide rebuild check to CI\r\n\r\nThis release focuses on performance and stability in long-running sessions.\r\nWith `--compress` enabled, `hwatch` now reuses existing diffs to update `stdout` and `stderr` history without decompressing the same output again, even when using `--no-summary`.",
   "reactions": {
     "url": "https://api.github.com/repos/blacknon/hwatch/releases/504119216/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
     "heart": 0,
-    "rocket": 1,
+    "rocket": 2,
     "eyes": 0
   }
 }
