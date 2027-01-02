@@ -47,12 +47,12 @@ Total: **13,267** lines of code across **63** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 2 | 0 | 0 | 0 | 7 |
-| last60d | 2026-11-02 | 1 | 2 | 0 | 0 | 0 | 7 |
-| 90d | 2026-10-03 | 1 | 2 | 0 | 0 | 0 | 7 |
-| last180d | 2026-07-05 | 1 | 2 | 0 | 0 | 0 | 9 |
-| 360d | 2026-01-06 | 5 | 26 | 0 | 3 | 1 | 272 |
-| last720d | 2025-01-11 | 6 | 36 | 0 | 14 | 5 | 457 |
+| 30d | 2026-12-03 | 1 | 2 | 0 | 0 | 0 | 7 |
+| last60d | 2026-11-03 | 1 | 2 | 0 | 0 | 0 | 7 |
+| 90d | 2026-10-04 | 1 | 2 | 0 | 0 | 0 | 7 |
+| last180d | 2026-07-06 | 1 | 2 | 0 | 0 | 0 | 9 |
+| 360d | 2026-01-07 | 5 | 26 | 0 | 3 | 1 | 272 |
+| last720d | 2025-01-12 | 6 | 36 | 0 | 14 | 5 | 457 |
 
 ## Release assets
 
@@ -79,13 +79,13 @@ Total: **13,267** lines of code across **63** files in the top 5 languages.
 
 ## Distribution status
 
-Reported by **29** distros on [repology.org](https://repology.org/project/hwatch). **2** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+Reported by **30** distros on [repology.org](https://repology.org/project/hwatch). **6** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Debian unstable | `0.4.2` | ⚠️ outdated |
+| Debian unstable | `0.4.2` | 🪦 legacy |
 | Debian 14 | `0.4.2` | ⚠️ outdated |
-| Homebrew | `HEAD` | 🔄 rolling |
+| Homebrew | `0.4.3` | ✅ latest |
 | Nix unstable | `0.4.2` | ⚠️ outdated |
 | Alpine edge | `0.3.11` | ⚠️ outdated |
 
@@ -98,4 +98,4 @@ Install metadata for hwatch lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:54:26Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:14:04Z._
