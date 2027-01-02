@@ -1,56 +1,36 @@
-- repo: homebrew
+- repo: nix_stable_24_11
   srcname: hwatch
   visiblename: hwatch
-  version: HEAD
+  version: 0.3.16
   origversion: null
-  status: rolling
+  status: outdated
   summary: Modern alternative to the watch command
-- repo: kali_rolling
-  subrepo: main
-  srcname: hwatch
-  binnames:
-    - hwatch
-  visiblename: hwatch
-  version: 0.4.2
-  origversion: 0.4.2-3
-  status: outdated
   maintainers:
-    - blacknon@orebibou.com
-  categories:
-    - utils
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: hwatch
-  binnames:
-    - hwatch
-  visiblename: hwatch
-  version: 0.4.2
-  origversion: 0.4.2-3
-  status: outdated
-  maintainers:
-    - blacknon@orebibou.com
-  categories:
-    - utils
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: hwatch
-  binnames:
-    - hwatch
-  visiblename: hwatch
-  version: 0.4.2
-  origversion: 0.4.2-3
-  status: outdated
-  maintainers:
-    - blacknon@orebibou.com
-  categories:
-    - utils
-- repo: homebrew
+    - hamburger1984@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
   srcname: hwatch
   visiblename: hwatch
-  version: 0.4.3
+  version: 0.3.19
   origversion: null
-  status: newest
+  status: outdated
   summary: Modern alternative to the watch command
+  maintainers:
+    - hamburger1984@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: hwatch
+  visiblename: hwatch
+  version: 0.3.19
+  origversion: null
+  status: outdated
+  summary: Modern alternative to the watch command
+  maintainers:
+    - hamburger1984@gmail.com
+  licenses:
+    - MIT
 - repo: alpine_edge
   subrepo: testing
   srcname: hwatch
@@ -184,13 +164,79 @@
     - blacknon@orebibou.com
   categories:
     - utils
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: hwatch
+  binnames:
+    - hwatch
+  visiblename: hwatch
+  version: 0.4.2
+  origversion: 0.4.2-3
+  status: legacy
+  maintainers:
+    - blacknon@orebibou.com
+  categories:
+    - utils
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: hwatch
+  binnames:
+    - hwatch
+  visiblename: hwatch
+  version: 0.4.3
+  origversion: 0.4.3-1
+  status: newest
+  maintainers:
+    - blacknon@orebibou.com
+  categories:
+    - utils
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: hwatch
+  binnames:
+    - hwatch
+  visiblename: hwatch
+  version: 0.4.3
+  origversion: 0.4.3-1
+  status: newest
+  maintainers:
+    - blacknon@orebibou.com
+  categories:
+    - utils
+- repo: homebrew
+  srcname: hwatch
+  visiblename: hwatch
+  version: 0.4.3
+  origversion: null
+  status: newest
+  summary: Modern alternative to the watch command
+- repo: homebrew
+  srcname: hwatch
+  visiblename: hwatch
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Modern alternative to the watch command
+- repo: kali_rolling
+  subrepo: main
+  srcname: hwatch
+  binnames:
+    - hwatch
+  visiblename: hwatch
+  version: 0.4.2
+  origversion: 0.4.2-3
+  status: outdated
+  maintainers:
+    - blacknon@orebibou.com
+  categories:
+    - utils
 - repo: macports
   srcname: sysutils/hwatch
   binname: hwatch
   visiblename: hwatch
-  version: 0.4.2
+  version: 0.4.3
   origversion: null
-  status: outdated
+  status: newest
   summary: hwatch is an alternative watch command that records the result of command execution and can display history and diffs.
   maintainers:
     - herbygillot@github
@@ -202,39 +248,6 @@
   srcname: hwatch
   visiblename: hwatch
   version: 0.3.13
-  origversion: null
-  status: outdated
-  summary: Modern alternative to the watch command
-  maintainers:
-    - hamburger1984@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: hwatch
-  visiblename: hwatch
-  version: 0.3.16
-  origversion: null
-  status: outdated
-  summary: Modern alternative to the watch command
-  maintainers:
-    - hamburger1984@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: hwatch
-  visiblename: hwatch
-  version: 0.3.19
-  origversion: null
-  status: outdated
-  summary: Modern alternative to the watch command
-  maintainers:
-    - hamburger1984@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: hwatch
-  visiblename: hwatch
-  version: 0.3.19
   origversion: null
   status: outdated
   summary: Modern alternative to the watch command
@@ -307,9 +320,9 @@
   binnames:
     - hwatch
   visiblename: hwatch
-  version: 0.4.2
-  origversion: 0.4.2-3
-  status: outdated
+  version: 0.4.3
+  origversion: 0.4.3-1
+  status: newest
   maintainers:
     - blacknon@orebibou.com
   categories:
